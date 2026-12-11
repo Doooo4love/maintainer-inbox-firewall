@@ -1,0 +1,12 @@
+name: Maintainer Inbox Firewall
+description: Rate-limit, duplicate-check and label incoming issues and PRs.
+inputs:
+  github-token:
+    required: true
+  max-per-day:
+    default: '3'
+  require-ai-disclosure:
+    default: 'false'
+runs:
+  using: node20
+  main: src/index.js
